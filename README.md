@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=project-devops-deploy">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # Project DevOps Deploy
+
+[![CI](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=project-devops-deploy), образовательного проекта.
 
 Bulletin board service.
 
@@ -57,6 +73,7 @@ if you need to confirm a property name.
 ### Backend (local dev profile)
 
 1. Install prerequisites from the **Requirements** section.
+
 2. From the repository root start the backend:
 
     ```bash
@@ -87,6 +104,7 @@ Filters are processed via JPA Specifications so the same contract is available t
 
 1. Export the environment variables from the table above (DB access, S3 storage, `JAVA_OPTS`, etc.). The defaults in
    `application-prod.yml` show the exact property names if you need to double-check.
+
 2. Build and launch the backend:
 
     ```bash
@@ -108,6 +126,7 @@ See [Makefile](./Makefile)
 ### Development
 
 1. Install Node.js 24 LTS (or newer) and npm.
+
 2. Install dependencies and start the Vite dev server:
 
     ```bash
@@ -207,6 +226,7 @@ docker run --rm --platform linux/amd64 -p 8080:8080 -p 9090:9090 artemstepanenko
 CI publishes every push to `main` (see [Publish from CI](#publish-from-ci)); push by hand only when CI is not an option.
 
 1. Create a Docker Hub personal access token with Read & Write scope (Account settings → Personal access tokens).
+
 2. Log in and paste the token when prompted for a password, so it never lands in shell history:
 
     ```bash

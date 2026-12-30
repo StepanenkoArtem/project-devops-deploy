@@ -6,11 +6,25 @@ updates:
     directory: "/frontend"
     schedule:
       interval: "monthly"
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 2
     groups:
-      all-npm-dependencies:
-        patterns:
-          - "*"
+      all-npm-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      all-npm-major:
+        patterns: ["*"]
+        update-types: ["major"]
+    # react-admin задаёт MUI и React в зависимостях и peerDependencies. Мажор,
+    # который react-admin ещё не поддерживает, npm ставит второй копией рядом
+    # со старой, и админка падает при запуске. Мажоры этих пакетов поднимаются
+    # руками вместе с react-admin.
+    ignore:
+      - dependency-name: "@mui/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react-dom"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "gradle"
     cooldown:
@@ -18,11 +32,14 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 2
     groups:
-      all-gradle-dependencies:
-        patterns:
-          - "*"
+      all-gradle-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      all-gradle-major:
+        patterns: ["*"]
+        update-types: ["major"]
 
   - package-ecosystem: "github-actions"
     cooldown:
@@ -30,8 +47,11 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 2
     groups:
-      all-github-actions-dependencies:
-        patterns:
-          - "*"
+      all-github-actions-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      all-github-actions-major:
+        patterns: ["*"]
+        update-types: ["major"]
