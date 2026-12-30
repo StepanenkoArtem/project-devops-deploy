@@ -104,6 +104,7 @@ Filters are processed via JPA Specifications so the same contract is available t
 
 1. Export the environment variables from the table above (DB access, S3 storage, `JAVA_OPTS`, etc.). The defaults in
    `application-prod.yml` show the exact property names if you need to double-check.
+
 2. Build and launch the backend:
 
     ```bash
@@ -225,6 +226,7 @@ docker run --rm --platform linux/amd64 -p 8080:8080 -p 9090:9090 artemstepanenko
 CI publishes every push to `main` (see [Publish from CI](#publish-from-ci)); push by hand only when CI is not an option.
 
 1. Create a Docker Hub personal access token with Read & Write scope (Account settings → Personal access tokens).
+
 2. Log in and paste the token when prompted for a password, so it never lands in shell history:
 
     ```bash
