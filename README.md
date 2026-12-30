@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=project-devops-deploy">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # Project DevOps Deploy
+
+[![CI](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/project-devops-deploy/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=project-devops-deploy), образовательного проекта.
 
 Bulletin board service.
 
@@ -57,6 +73,7 @@ if you need to confirm a property name.
 ### Backend (local dev profile)
 
 1. Install prerequisites from the **Requirements** section.
+
 2. From the repository root start the backend:
 
     ```bash
@@ -108,6 +125,7 @@ See [Makefile](./Makefile)
 ### Development
 
 1. Install Node.js 24 LTS (or newer) and npm.
+
 2. Install dependencies and start the Vite dev server:
 
     ```bash

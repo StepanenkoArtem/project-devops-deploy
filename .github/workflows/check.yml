@@ -30,7 +30,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: jdx/mise-action@82a612c5ab8bcda7cc5db6b7e81a8e7584c3dc6e # v5.2.3
+      - uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
 
       - name: Run checks
         run: mise run check
@@ -48,7 +48,7 @@ jobs:
           commitlint --from "$FROM" --to "$TO"
 
       - name: Secrets
-        run: betterleaks git --log-opts="$FROM..$TO" --no-banner .
+        run: betterleaks git --revision="$FROM..$TO" --no-banner .
         env:
           FROM: ${{ github.event.pull_request.base.sha || github.event.before }}
           TO: ${{ github.event.pull_request.head.sha || github.sha }}
